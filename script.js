@@ -87,7 +87,7 @@ createApp({
           id: 2,
           title: "Quick Library",
           description: "Quick is a Java library that simplifies and shortens Java code.",
-          image: "images/quick library.png",
+          image: "images/Quick Library.png",
           link: "https://quickjava.netlify.app/",
           technologies: [
             {
