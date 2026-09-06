@@ -1,3 +1,4 @@
+```js
 // استيراد createApp من Vue 3 من الـ CDN
 const { createApp } = Vue;
 
@@ -21,6 +22,28 @@ createApp({
       projects: [
         {
           id: 0,
+          title: "Quick Library",
+          description: "Quick is a Java library that simplifies and shortens Java code.",
+          image: "images/Quick Library.png",
+          link: "https://quickjava.netlify.app/",
+          technologies: [
+            {
+              name: "Java",
+              icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+            },
+            {
+              name: "Maven",
+              icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg"
+            },
+            {
+              name: "JitPack",
+              icon: "https://assets.streamlinehq.com/image/private/w_300,h_300,ar_1/f_auto/v1/icons/logos/jitpack-19jcr5a8gosvpdzk5yjhij.png/jitpack-5x7sf0q6lvj1tiy4ye7w9f.png?_a=DATAiZAAZAA0"
+            }
+          ]
+        },
+
+        {
+          id: 1,
           title: "Waseel",
           description: "Waseel is a Job Application Tracker web app",
           image: "images/waseel.png",
@@ -54,7 +77,7 @@ createApp({
         },
 
         {
-          id: 1,
+          id: 2,
           title: "Watad",
           description: "Watad is a Gym Tracker web app",
           image: "images/watad.svg",
@@ -79,28 +102,6 @@ createApp({
             {
               name: "PostgreSQL (PL/pgSQL)",
               icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-            }
-          ]
-        },
-
-        {
-          id: 2,
-          title: "Quick Library",
-          description: "Quick is a Java library that simplifies and shortens Java code.",
-          image: "images/Quick Library.png",
-          link: "https://quickjava.netlify.app/",
-          technologies: [
-            {
-              name: "Java",
-              icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
-            },
-            {
-              name: "Maven",
-              icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg"
-            },
-            {
-              name: "JitPack",
-              icon: "https://jitpack.io/img/jitpack-logo.svg"
             }
           ]
         },
@@ -408,3 +409,4 @@ createApp({
     );
   }
 }).mount('#app');
+```
