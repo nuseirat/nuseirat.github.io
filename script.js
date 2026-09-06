@@ -52,6 +52,7 @@ createApp({
             }
           ]
         },
+
         {
           id: 1,
           title: "Watad",
@@ -81,6 +82,29 @@ createApp({
             }
           ]
         },
+
+        {
+          id: 2,
+          title: "Quick Library",
+          description: "Quick is a Java library that simplifies and shortens Java code.",
+          image: "images/quick library.png",
+          link: "https://quickjava.netlify.app/",
+          technologies: [
+            {
+              name: "Java",
+              icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+            },
+            {
+              name: "Maven",
+              icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg"
+            },
+            {
+              name: "JitPack",
+              icon: "https://jitpack.io/img/jitpack-logo.svg"
+            }
+          ]
+        },
+
         {
           id: 3,
           title: "AOU GPA Calculator",
@@ -102,6 +126,7 @@ createApp({
             }
           ]
         },
+
         {
           id: 4,
           title: "Al-Nusayrat",
@@ -123,6 +148,7 @@ createApp({
             }
           ]
         },
+
         {
           id: 5,
           title: "CertifyMaster",
@@ -196,7 +222,8 @@ createApp({
           id: 2,
           title: "Programmer's Day Winner",
           institution: "Arab Open University | 2023",
-          description: "Recognized for outstanding programming skills in Python for recreating the gmae 2048.",
+          description:
+            "Recognized for outstanding programming skills in Python for recreating the game 2048.",
           icon: "fas fa-code"
         },
         {
@@ -211,30 +238,63 @@ createApp({
           id: 4,
           title: "Poetry Creativity Prize",
           institution: "Imam Abdulrahman bin Faisal University | 2021",
-          description: "Honored for Writing a Poem about Saudi Arabia Which Got Printed and Published.",
+          description:
+            "Honored for Writing a Poem about Saudi Arabia Which Got Printed and Published.",
           icon: "fas fa-feather-alt"
         }
       ],
 
       // ===== الأدوات والتقنيات =====
       tools: [
-        { name: "FastAPI", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" },
-        { name: "SpringBoot", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
-        { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
-        { name: "Vue.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" },
-        { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
-        { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
-        { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
-        { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
-        { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
-        { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" }
+        {
+          name: "FastAPI",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+        },
+        {
+          name: "SpringBoot",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"
+        },
+        {
+          name: "Java",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"
+        },
+        {
+          name: "Vue.js",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg"
+        },
+        {
+          name: "Python",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        },
+        {
+          name: "JavaScript",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+        },
+        {
+          name: "HTML5",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+        },
+        {
+          name: "CSS3",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+        },
+        {
+          name: "TypeScript",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
+        },
+        {
+          name: "PostgreSQL",
+          icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+        }
       ]
     };
   },
 
   computed: {
     visibleProjects() {
-      return this.showAllProjects ? this.projects : this.projects.slice(0, 3);
+      return this.showAllProjects
+        ? this.projects
+        : this.projects.slice(0, 3);
     }
   },
 
@@ -242,9 +302,11 @@ createApp({
     showMoreProjects() {
       this.showAllProjects = true;
     },
+
     showLessProjects() {
       this.showAllProjects = false;
     },
+
     downloadCV() {
       this.downloadIcon = 'fas fa-spinner fa-spin';
 
@@ -261,25 +323,31 @@ createApp({
         }, 1500);
       }, 1000);
     },
+
     expandImage(event) {
       const img = event.currentTarget.querySelector('img');
+
       this.modalImageSrc = img.src;
       this.modalVisible = true;
     },
+
     closeModal() {
       this.modalVisible = false;
     },
+
     handleMouseMove(e) {
       if (this.$refs.cursor) {
         this.$refs.cursor.style.left = e.clientX + 'px';
         this.$refs.cursor.style.top = e.clientY + 'px';
       }
     },
+
     handleMouseEnter() {
       if (this.$refs.cursor) {
         this.$refs.cursor.style.transform = 'scale(1.5)';
       }
     },
+
     handleMouseLeave() {
       if (this.$refs.cursor) {
         this.$refs.cursor.style.transform = 'scale(1)';
@@ -293,25 +361,50 @@ createApp({
       once: true
     });
 
-    document.addEventListener('mousemove', this.handleMouseMove);
+    document.addEventListener(
+      'mousemove',
+      this.handleMouseMove
+    );
 
-    document.querySelectorAll('a, button, .project-image, .tool-card').forEach(element => {
-      element.addEventListener('mouseenter', this.handleMouseEnter);
-      element.addEventListener('mouseleave', this.handleMouseLeave);
-    });
+    document
+      .querySelectorAll(
+        'a, button, .project-image, .tool-card'
+      )
+      .forEach(element => {
+        element.addEventListener(
+          'mouseenter',
+          this.handleMouseEnter
+        );
 
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth' });
-        }
+        element.addEventListener(
+          'mouseleave',
+          this.handleMouseLeave
+        );
       });
-    });
+
+    document
+      .querySelectorAll('a[href^="#"]')
+      .forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+
+          const target = document.querySelector(
+            this.getAttribute('href')
+          );
+
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth'
+            });
+          }
+        });
+      });
   },
 
   beforeUnmount() {
-    document.removeEventListener('mousemove', this.handleMouseMove);
+    document.removeEventListener(
+      'mousemove',
+      this.handleMouseMove
+    );
   }
 }).mount('#app');
